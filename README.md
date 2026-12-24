@@ -1,17 +1,52 @@
-# tiie
+# Tiies – Flutter Application
 
-Hello World
+## About the Project
 
-## Getting Started
+Tiies is a Flutter-based application designed to provide users with an interactive, user-friendly, and efficient digital experience. The project includes an enhanced user interface and integrated application features.
 
-This project is a starting point for a Flutter application.
+## Technologies Used
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter
+- Dart
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- User-friendly interface
+- Interactive application screens
+- Integrated application functionality
+- Responsive UI design
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/uswashabbir2004/Tiies.git
+   ```
+
+2. Open the project directory:
+
+   ```bash
+   cd Tiies
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+## Project Structure
+
+The project follows Flutter's standard structure, with application source code located in the `lib` directory.
+
+## Developer
+
+Uswa Shabbir
+
